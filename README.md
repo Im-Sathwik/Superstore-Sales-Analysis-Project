@@ -2,7 +2,7 @@
 
 An end-to-end analysis of the Superstore retail dataset: data inspection, cleaning, data modelling, KPI creation, business analysis, and visualization (Excel charts plus an interactive HTML dashboard).
 
-> **Author:** Sathwik Shetty | [LinkedIn](#) | [GitHub](#)  <!-- add your links -->
+> **Author:** Sathwik Shetty | [LinkedIn](https://www.linkedin.com/in/sathwik-shetty07/) | [GitHub](https://github.com/Im-Sathwik)  <!-- add your links -->
 
 ---
 
